@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
+<title id="title">Zekai's Workshop</title><desc id="desc">Two comic panels: a cited study guide and an agent skill under review.</desc>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4b5874" opacity=".30"/></pattern></defs>
+<rect x="1" y="1" width="998" height="208" rx="20" fill="#f4efe2" stroke="#1c293b" stroke-width="2"/>
+<g font-family="ui-monospace,Consolas,monospace" fill="#243248">
+<text x="33" y="45" font-size="14" letter-spacing="3">FIELD NOTES / 01</text>
+<text x="30" y="101" font-family="system-ui,sans-serif" font-size="49" font-weight="760">The Workshop</text>
+<path d="M33 121H377" stroke="#243248" stroke-width="2"/>
+<text x="34" y="151" font-size="16">Open source for learning</text>
+<text x="34" y="176" font-size="16">and safer AI agents.</text>
+</g>
+<g stroke="#243248" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="416" y="23" width="263" height="164" rx="8" fill="#dbe8f2"/>
+<rect x="416" y="23" width="263" height="164" rx="8" fill="url(#dots)" stroke="none"/>
+<path d="M456 56h91l20 20v79H456z" fill="#fbfaf3"/><path d="M547 56v20h20M473 97h69m-69 14h55m-55 14h37" fill="none"/>
+<path d="M571 116q15 0 19-15" fill="none" stroke-dasharray="3 5"/>
+<path d="M585 57h68v46h-48l-10 10v-10h-10z" fill="#ffe09b"/>
+<path d="M606 74h27m-27 12h17" fill="none"/>
+<rect x="699" y="23" width="273" height="164" rx="8" fill="#ddebe1"/>
+<rect x="699" y="23" width="273" height="164" rx="8" fill="url(#dots)" stroke="none"/>
+<rect x="736" y="56" width="110" height="91" rx="8" fill="#fbfaf3"/>
+<path d="M736 78h110m-92-11h3m7 0h3m-10 31 9 8-9 8m17 0h18" fill="none"/>
+<path d="M867 64 905 76v23c0 23-15 40-38 50-23-10-38-27-38-50V76z" fill="#ffe09b"/>
+<path d="m851 103 11 11 20-24" fill="none" stroke-width="4"/>
+<path d="M921 77l12-9m-9 22h14" fill="none"/>
+</g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="bold" fill="#243248"><text x="435" y="173">01 / TRACE THE SOURCE</text><text x="718" y="173">02 / INSPECT THE SKILL</text></g>
+</svg>
