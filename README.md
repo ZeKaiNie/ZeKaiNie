@@ -1,7 +1,8 @@
 <p><picture><source media="(max-width: 580px)" srcset="./fieldnotes/hero-narrow.svg"><img width="100%" src="./fieldnotes/hero.svg" alt="Zekai Nie. Computing undergrad building open-source tools for learning and safer AI agents."></picture></p>
 
 <p><picture><source media="(max-width: 580px)" srcset="./fieldnotes/works-narrow.svg"><img width="100%" src="./fieldnotes/works.svg" alt="一些作品 / Selected work"></picture></p>
-<p><a href="https://github.com/ZeKaiNie/universal-examprep-skill"><picture><source media="(max-width: 580px)" srcset="./fieldnotes/row-1-narrow.svg"><img width="100%" src="./fieldnotes/row-1.svg" alt="Exam Cram Coach. Cramming for finals? Drop in your slides, homework, and past exams, then work through key problems to prep for a pass. 638 stars. Author."></picture></a></p>
+<p><a href="https://github.com/ZeKaiNie/universal-examprep-skill"><picture><source media="(max-width: 580px)" srcset="./fieldnotes/row-1-narrow.svg"><img width="100%" src="./fieldnotes/row-1.svg" alt="Exam Cram Coach. Cramming for finals? Drop in your slides, homework, and past exams, then work through key problems to prep for a pass. 638 stars. Author."></picture></a>
+<a href="https://github.com/ZeKaiNie/skillguard"><picture><source media="(max-width: 580px)" srcset="./fieldnotes/row-2-narrow.svg"><img width="100%" src="./fieldnotes/row-2.svg" alt="SkillGuard. Audit agent skills before installation with static checks, optional LLM review, and isolated execution. 1 star. Author."></picture></a></p>
 
 <p><sub>Exam Cram Coach 收录于 <a href="https://github.com/hesreallyhim/awesome-claude-code/pull/3153">Awesome Claude Code</a> 与 <a href="https://github.com/Piebald-AI/awesome-gemini-cli/pull/153">Awesome Gemini CLI</a>。</sub></p>
 
