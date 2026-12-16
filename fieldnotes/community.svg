@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="53" viewBox="0 0 960 53" role="img"><title>社区贡献 / upstream contributions</title><style>
+.ink{fill:#24272f}.muted{fill:#595a68}.accent{fill:#525ab4}.soft{fill:#777789}.rule{stroke:#c5c4d6}.paper{fill:#f5f1e8}
+.serif{font-family:Georgia,'Times New Roman',serif}.cn{font-family:'Songti SC','Noto Serif CJK SC',SimSun,serif}.sans{font-family:system-ui,'Segoe UI',sans-serif}.mono{font-family:ui-monospace,Consolas,monospace}
+@media(prefers-color-scheme:dark){.ink{fill:#eae7f0}.muted{fill:#b8b8c9}.accent{fill:#b1b7ff}.soft{fill:#a5a6ba}.rule{stroke:#454960}.paper{fill:#211f2d}}
+</style><text x="3" y="34" class="cn ink" font-size="24" letter-spacing="2">社区贡献</text><text x="132" y="33" class="serif muted" font-style="italic" font-size="18">upstream contributions</text><path d="M328 28h580" class="rule" stroke-width="1" fill="none"/><text x="956" y="33" text-anchor="end" class="mono accent" font-size="12" letter-spacing="2">02</text></svg>
