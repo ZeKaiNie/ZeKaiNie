@@ -8,6 +8,6 @@
 
 <p><picture><source media="(max-width: 580px)" srcset="./fieldnotes/community-narrow.svg"><img width="100%" src="./fieldnotes/community.svg" alt="社区贡献 / Upstream contributions"></picture></p>
 <p><a href="https://github.com/VoltAgent/claude-code-skills/pull/1068"><picture><source media="(max-width: 580px)" srcset="./fieldnotes/row-3-narrow.svg"><img width="100%" src="./fieldnotes/row-3.svg" alt="VoltAgent / claude-code-skills, 38,201 repository stars. 1 merged personal PR, #1068, to list Exam Cram Coach."></picture></a>
-<a href="https://github.com/Minglink/dsh-infinite-gen-n/pull/16"><picture><source media="(max-width: 580px)" srcset="./fieldnotes/row-4-narrow.svg"><img width="100%" src="./fieldnotes/row-4.svg" alt="Minglink / dsh-infinite-gen-n, 3,999 repository stars. Contributed Android automation support, merged PR #16."></picture></a></p>
+<a href="https://github.com/Minglink/dsh-infinite-gen-n/pull/16"><picture><source media="(max-width: 580px)" srcset="./fieldnotes/row-4-narrow.svg"><img width="100%" src="./fieldnotes/row-4.svg" alt="Minglink / dsh-infinite-gen-n, 4,001 repository stars. Contributed Android automation support, merged PR #16."></picture></a></p>
 
 <p><sub><a href="https://x.com/lulukoaz">X / @lulukoaz ↗</a> &nbsp;·&nbsp; Stars updated 2026-12-18</sub></p>
