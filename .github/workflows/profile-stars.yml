@@ -1,0 +1,39 @@
+name: Refresh profile stars
+
+on:
+  schedule:
+    - cron: "37 1 * * *" # Daily at 09:37 China time.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-stars.yml"
+      - "scripts/refresh-profile-stars.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stars
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Read public repository counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/refresh-profile-stars.mjs
+      - name: Publish changed cards
+        run: |
+          git add -- README.md fieldnotes/row-{1,2,3,4}{,-narrow}.svg
+          if git diff --cached --quiet; then
+            echo "No changed star counts."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile star counts'
+          git push origin HEAD:main
